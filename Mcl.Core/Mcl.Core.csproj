@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <ProjectGuid>{8E75B70D-7262-44F9-98CE-B4BDBE1A1826}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Mcl.Core</RootNamespace>
+    <AssemblyName>Mcl.Core</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <FileAlignment>512</FileAlignment>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableDefaultItems>False</EnableDefaultItems>
+  </PropertyGroup>
+  <PropertyGroup />
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <Prefer32bit>true</Prefer32bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Dotnetdetour\AssemblyUtil.cs" />
+    <Compile Include="Dotnetdetour\ClrMethodHook.cs" />
+    <Compile Include="Dotnetdetour\Dialogs\Login\AccountManagerDialog.cs" />
+    <Compile Include="Dotnetdetour\Dialogs\Login\AddAccountDialog.cs" />
+    <Compile Include="Dotnetdetour\Dialogs\Login\CaptchaDialog.cs" />
+    <Compile Include="Dotnetdetour\Dialogs\Login\LoginSelectionDialog.cs" />
+    <Compile Include="Dotnetdetour\Dialogs\Login\PhoneVerifyDialog.cs" />
+    <Compile Include="Dotnetdetour\HookList\ProcessStart.cs" />
+    <Compile Include="Dotnetdetour\HookList\WebRequestHook.cs" />
+    <Compile Include="Dotnetdetour\Modules\BetterLogin.cs" />
+    <Compile Include="Dotnetdetour\WpfConfig.cs" />
+    <Compile Include="Dotnetdetour\DestAndOri.cs" />
+    <Compile Include="Dotnetdetour\DetourFactory.cs" />
+    <Compile Include="Dotnetdetour\DetourWays\NativeDetourFor32Bit.cs" />
+    <Compile Include="Dotnetdetour\DetourWays\NativeDetourFor64Bit.cs" />
+    <Compile Include="Dotnetdetour\Extensions\TypeExtensions.cs" />
+    <Compile Include="Dotnetdetour\HookList\FileIo.cs" />
+    <Compile Include="Dotnetdetour\HookList\NLogConfig.cs" />
+    <Compile Include="Dotnetdetour\HookMethodAttribute.cs" />
+    <Compile Include="Dotnetdetour\IDetour.cs" />
+    <Compile Include="Dotnetdetour\IMethodHook.cs" />
+    <Compile Include="Dotnetdetour\IMethodHookWithSet.cs" />
+    <Compile Include="Dotnetdetour\IMethodMonitor.cs" />
+    <Compile Include="Dotnetdetour\Initialize.cs" />
+    <Compile Include="Dotnetdetour\LDasm.cs" />
+    <Compile Include="Dotnetdetour\MethodHook.cs" />
+    <Compile Include="Dotnetdetour\Monitor.cs" />
+    <Compile Include="Dotnetdetour\MonitorAttribute.cs" />
+    <Compile Include="Dotnetdetour\NativeAPI.cs" />
+    <Compile Include="Dotnetdetour\NonPublicParameterTypeAttribute.cs" />
+    <Compile Include="Dotnetdetour\OriginalAttribute.cs" />
+    <Compile Include="Dotnetdetour\OriginalMethodAttribute.cs" />
+    <Compile Include="Dotnetdetour\Protection.cs" />
+    <Compile Include="Dotnetdetour\RelocatedMethodAttribute.cs" />
+    <Compile Include="Dotnetdetour\RememberTypeAttribute.cs" />
+    <Compile Include="Dotnetdetour\Settings\ConfigManager.cs" />
+    <Compile Include="Dotnetdetour\ShadowMethodAttribute.cs" />
+    <Compile Include="Extensions\CollectionExtensions.cs" />
+    <Compile Include="Extensions\MiscExtensions.cs" />
+    <Compile Include="Extensions\ResponseStatusExtensions.cs" />
+    <Compile Include="Extensions\StringExtensions.cs" />
+    <Compile Include="Manager\PathManager.cs" />
+    <Compile Include="NeteaseProtocol\X19Http.cs" />
+    <Compile Include="Network\DataFormat.cs" />
+    <Compile Include="Network\FileParameter.cs" />
+    <Compile Include="Network\Http.cs" />
+    <Compile Include="Network\HttpCookie.cs" />
+    <Compile Include="Network\HttpFile.cs" />
+    <Compile Include="Network\HttpHeader.cs" />
+    <Compile Include="Network\HttpMethod.cs" />
+    <Compile Include="Network\HttpParameter.cs" />
+    <Compile Include="Network\HttpResponse.cs" />
+    <Compile Include="Network\Interface\IHttp.cs" />
+    <Compile Include="Network\Interface\IHttpFactory.cs" />
+    <Compile Include="Network\Interface\IHttpResponse.cs" />
+    <Compile Include="Network\Interface\INetClient.cs" />
+    <Compile Include="Network\Interface\INetRequest.cs" />
+    <Compile Include="Network\Interface\INetResponse.2.cs" />
+    <Compile Include="Network\Interface\INetResponse.cs" />
+    <Compile Include="Network\Interface\SimpleFactory.cs" />
+    <Compile Include="Network\Method.cs" />
+    <Compile Include="Network\NetClient.cs" />
+    <Compile Include="Network\NetRequest.cs" />
+    <Compile Include="Network\NetRequestAsyncHandle.cs" />
+    <Compile Include="Network\NetResponse.2.cs" />
+    <Compile Include="Network\NetResponse.cs" />
+    <Compile Include="Network\NetResponseBase.cs" />
+    <Compile Include="Network\NetResponseCookie.cs" />
+    <Compile Include="Network\Parameter.cs" />
+    <Compile Include="Network\ParameterType.cs" />
+    <Compile Include="Network\ResponseStatus.cs" />
+    <Compile Include="Network\TimeOutState.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Tools\Login\AccountManager.cs" />
+    <Compile Include="Tools\Login\MpayPhone.cs" />
+    <Compile Include="Tools\Login\_4399.cs" />
+    <Compile Include="Tools\Login\_4399Captcha.cs" />
+    <Compile Include="Tools\X19Crypt.cs" />
+    <Compile Include="Tools\X19SignHelper.cs" />
+    <Compile Include="Tools\XxteaEncryption.cs" />
+    <Compile Include="Utils\AppMutexHelper.cs" />
+    <Compile Include="Utils\RegistryHelper.cs" />
+    <Compile Include="Utils\RegKey.cs" />
+    <Compile Include="Utils\Util\FileVersionHelper.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="CefSharp">
+      <HintPath>E:\MCLauncher\CefSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>E:\MCLauncher\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="NLog">
+      <HintPath>E:\MCLauncher\NLog.dll</HintPath>
+    </Reference>
+    <Reference Include="Pri.LongPath">
+      <HintPath>E:\MCLauncher\Pri.LongPath.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Web" />
+    <Reference Include="PresentationCore, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" />
+    <Reference Include="PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="websocket-sharp">
+      <HintPath>E:\MCLauncher\websocket-sharp.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="WPFControls">
+      <HintPath>E:\MCLauncher\WPFControls.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.0-preview.7.25380.108" />
+    <PackageReference Include="System.Net.Http" Version="4.3.4" />
+  </ItemGroup>
+</Project>
